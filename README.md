@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💸 CashNest
+# CashNest
 
 **Your money, simply organised.**
 A fast, private personal-finance app for Android — built natively with Kotlin & Jetpack Compose.
@@ -10,6 +10,45 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&labelColor=161A2B&logo=android&logoColor=white)
 
 ### [⬇️ Download the latest APK](https://github.com/tharindu899/CashNest-releases/releases/latest)
+
+**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](docs/assets/CashNest-Demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-releases/issues)**
+
+</div>
+
+---
+
+## 🎬 Demo video
+
+<div align="center">
+
+[![Watch the CashNest demo — click to play](docs/assets/demo-banner.jpg)](docs/assets/CashNest-Demo.mp4)
+
+*A 2-minute walkthrough. Click the banner to play it, or watch it on the [showcase website](https://cashnest-showcase.vercel.app).*
+
+</div>
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/assets/02-Home-Dashboard-Dark-Theme.jpg" width="200" alt="Home dashboard (dark)"><br><sub><b>Home dashboard</b></sub></td>
+    <td align="center"><img src="docs/assets/03-Analytics-Monthly-Overview.jpg" width="200" alt="Analytics monthly overview"><br><sub><b>Monthly overview</b></sub></td>
+    <td align="center"><img src="docs/assets/04-Analytics-Category-Breakdown.jpg" width="200" alt="Spending by category"><br><sub><b>Spending by category</b></sub></td>
+    <td align="center"><img src="docs/assets/05-Quick-Action-Menu.jpg" width="200" alt="Quick add menu"><br><sub><b>Quick add</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/assets/06-Records-Transactions-List.jpg" width="200" alt="Records"><br><sub><b>Records</b></sub></td>
+    <td align="center"><img src="docs/assets/08-Records-Budgets-List.jpg" width="200" alt="Budgets"><br><sub><b>Budgets</b></sub></td>
+    <td align="center"><img src="docs/assets/11-Home-Dashboard-Light-Theme.jpg" width="200" alt="Home dashboard (light)"><br><sub><b>Light theme</b></sub></td>
+    <td align="center"><img src="docs/assets/23-Create-PIN-and-Account-Setup.jpg" width="200" alt="Create PIN"><br><sub><b>PIN lock</b></sub></td>
+  </tr>
+</table>
+
+**[See all 24 screenshots on the showcase website →](https://cashnest-showcase.vercel.app/#screens)**
 
 </div>
 
@@ -46,6 +85,10 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 - This repository only hosts **signed release builds** of CashNest. The source code is private.
 - Every APK is signed with the same key, so updates install over the previous version.
 - Your financial data never leaves your device unless you choose to back it up to your own Google Drive.
+
+## 🌐 Showcase website
+
+The showcase site (demo video player, all 24 screenshots with a full-screen viewer, feature highlights and a direct APK download button) lives at **<https://cashnest-showcase.vercel.app>**.
 
 ## 🗒️ Release notes
 

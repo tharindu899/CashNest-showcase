@@ -11,7 +11,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 ### [⬇️ Download the latest APK](https://github.com/tharindu899/CashNest-releases/releases/latest)
 
-**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](docs/assets/CashNest-Demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-releases/issues)**
+**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](https://cashnest-showcase.vercel.app/assets/demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-releases/issues)**
 
 </div>
 
@@ -21,9 +21,9 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 <div align="center">
 
-[![Watch the CashNest demo — click to play](docs/assets/demo-banner.jpg)](docs/assets/CashNest-Demo.mp4)
+[![CashNest demo — click for the full video](https://cashnest-showcase.vercel.app/assets/demo-preview.gif)](https://cashnest-showcase.vercel.app/assets/demo.mp4)
 
-*A 2-minute walkthrough. Click the banner to play it, or watch it on the [showcase website](https://cashnest-showcase.vercel.app).*
+*Auto-playing preview (sped up). **[▶ Watch the full 2-minute video](https://cashnest-showcase.vercel.app/assets/demo.mp4)** or on the [showcase website](https://cashnest-showcase.vercel.app).*
 
 </div>
 
@@ -35,16 +35,16 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/02-Home-Dashboard-Dark-Theme.jpg" width="200" alt="Home dashboard (dark)"><br><sub><b>Home dashboard</b></sub></td>
-    <td align="center"><img src="docs/assets/03-Analytics-Monthly-Overview.jpg" width="200" alt="Analytics monthly overview"><br><sub><b>Monthly overview</b></sub></td>
-    <td align="center"><img src="docs/assets/04-Analytics-Category-Breakdown.jpg" width="200" alt="Spending by category"><br><sub><b>Spending by category</b></sub></td>
-    <td align="center"><img src="docs/assets/05-Quick-Action-Menu.jpg" width="200" alt="Quick add menu"><br><sub><b>Quick add</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/02-Home-Dashboard-Dark-Theme.webp" width="200" alt="Home dashboard (dark)"><br><sub><b>Home dashboard</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/03-Analytics-Monthly-Overview.webp" width="200" alt="Analytics monthly overview"><br><sub><b>Monthly overview</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/04-Analytics-Category-Breakdown.webp" width="200" alt="Spending by category"><br><sub><b>Spending by category</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/05-Quick-Action-Menu.webp" width="200" alt="Quick add menu"><br><sub><b>Quick add</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/06-Records-Transactions-List.jpg" width="200" alt="Records"><br><sub><b>Records</b></sub></td>
-    <td align="center"><img src="docs/assets/08-Records-Budgets-List.jpg" width="200" alt="Budgets"><br><sub><b>Budgets</b></sub></td>
-    <td align="center"><img src="docs/assets/11-Home-Dashboard-Light-Theme.jpg" width="200" alt="Home dashboard (light)"><br><sub><b>Light theme</b></sub></td>
-    <td align="center"><img src="docs/assets/23-Create-PIN-and-Account-Setup.jpg" width="200" alt="Create PIN"><br><sub><b>PIN lock</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/06-Records-Transactions-List.webp" width="200" alt="Records"><br><sub><b>Records</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/08-Records-Budgets-List.webp" width="200" alt="Budgets"><br><sub><b>Budgets</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/11-Home-Dashboard-Light-Theme.webp" width="200" alt="Home dashboard (light)"><br><sub><b>Light theme</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/23-Create-PIN-and-Account-Setup.webp" width="200" alt="Create PIN"><br><sub><b>PIN lock</b></sub></td>
   </tr>
 </table>
 

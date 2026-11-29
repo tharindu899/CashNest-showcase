@@ -5,13 +5,13 @@
 **Your money, simply organised.**
 A fast, private personal-finance app for Android — built natively with Kotlin & Jetpack Compose.
 
-[![Latest release](https://img.shields.io/github/v/release/tharindu899/CashNest-releases?style=for-the-badge&color=C6F432&labelColor=161A2B&label=latest)](https://github.com/tharindu899/CashNest-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/tharindu899/CashNest-releases/total?style=for-the-badge&color=5B6CFF&labelColor=161A2B)](https://github.com/tharindu899/CashNest-releases/releases)
+[![Latest release](https://img.shields.io/github/v/release/tharindu899/CashNest-showcase?style=for-the-badge&color=C6F432&labelColor=161A2B&label=latest)](https://github.com/tharindu899/CashNest-showcase/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/tharindu899/CashNest-showcase/total?style=for-the-badge&color=5B6CFF&labelColor=161A2B)](https://github.com/tharindu899/CashNest-showcase/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&labelColor=161A2B&logo=android&logoColor=white)
 
-### [⬇️ Download the latest APK](https://github.com/tharindu899/CashNest-releases/releases/latest)
+### [⬇️ Download the latest APK](https://github.com/tharindu899/CashNest-showcase/releases/latest)
 
-**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](https://cashnest-showcase.vercel.app/assets/demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-releases/issues)**
+**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](https://cashnest-showcase.vercel.app/assets/demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-showcase/issues)**
 
 </div>
 
@@ -73,7 +73,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 ## 📲 Install
 
-1. Open the [**latest release**](https://github.com/tharindu899/CashNest-releases/releases/latest) on your phone.
+1. Open the [**latest release**](https://github.com/tharindu899/CashNest-showcase/releases/latest) on your phone.
 2. Download `CashNest-vX.Y.Z.apk`.
 3. Tap the file and allow **Install unknown apps** for your browser if Android asks.
 4. Open CashNest and follow the short welcome setup.
@@ -92,11 +92,11 @@ The showcase site (demo video player, all 60 screenshots with a full-screen view
 
 ## 🗒️ Release notes
 
-Each release's changes are listed on the [Releases](https://github.com/tharindu899/CashNest-releases/releases) page and shown inside the app's update sheet.
+Each release's changes are listed on the [Releases](https://github.com/tharindu899/CashNest-showcase/releases) page and shown inside the app's update sheet.
 
 ## 🐞 Feedback
 
-Found a bug or have an idea? Open an [issue](https://github.com/tharindu899/CashNest-releases/issues) and describe what happened (phone model + Android version help).
+Found a bug or have an idea? Open an [issue](https://github.com/tharindu899/CashNest-showcase/issues) and describe what happened (phone model + Android version help).
 
 ---
 

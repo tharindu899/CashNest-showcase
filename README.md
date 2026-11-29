@@ -64,7 +64,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 | 📊 **Analytics** | Monthly overview, category watch and budget progress, colour-coded by category |
 | 🗂️ **Records** | Search & filter by category, account and date (day, month or range calendar) |
 | 💳 **Loans & budgets** | Track lending/borrowing with payments and reminders; weekly/monthly budgets |
-| 🌍 **Currencies** | Multi-currency accounts with live rates and a built-in converter |
+| 🌍 **Currencies** | Fiat and crypto accounts (BTC, ETH, USDT and more) with live rates and a built-in converter |
 | 🏷️ **Custom categories** | Your own expense & income categories with icons and colours |
 | 📤 **Export** | CSV · Excel · JSON · Markdown · PDF |
 | ☁️ **Backup** | Local backup file or Google Drive (private app folder) |

@@ -35,20 +35,20 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 <table>
   <tr>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/02-Home-Dashboard-Dark-Theme.webp" width="200" alt="Home dashboard (dark)"><br><sub><b>Home dashboard</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/03-Analytics-Monthly-Overview.webp" width="200" alt="Analytics monthly overview"><br><sub><b>Monthly overview</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/04-Analytics-Category-Breakdown.webp" width="200" alt="Spending by category"><br><sub><b>Spending by category</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/05-Quick-Action-Menu.webp" width="200" alt="Quick add menu"><br><sub><b>Quick add</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/01-Home-Dashboard-Dark-Theme.webp" width="200" alt="Home dashboard (dark)"><br><sub><b>Home dashboard</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/04-Analytics-Monthly-Overview.webp" width="200" alt="Analytics monthly overview"><br><sub><b>Monthly overview</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/05-Analytics-Category-Breakdown.webp" width="200" alt="Spending by category"><br><sub><b>Spending by category</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/18-Quick-Action-Menu.webp" width="200" alt="Quick add menu"><br><sub><b>Quick add</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/06-Records-Transactions-List.webp" width="200" alt="Records"><br><sub><b>Records</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/08-Records-Budgets-List.webp" width="200" alt="Budgets"><br><sub><b>Budgets</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/11-Home-Dashboard-Light-Theme.webp" width="200" alt="Home dashboard (light)"><br><sub><b>Light theme</b></sub></td>
-    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/23-Create-PIN-and-Account-Setup.webp" width="200" alt="Create PIN"><br><sub><b>PIN lock</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/09-Records-Transactions-List.webp" width="200" alt="Records"><br><sub><b>Records</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/12-Records-Budgets-List.webp" width="200" alt="Budgets"><br><sub><b>Budgets</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/36-Home-Dashboard-Light-Theme.webp" width="200" alt="Home dashboard (light)"><br><sub><b>Light theme</b></sub></td>
+    <td align="center"><img src="https://cashnest-showcase.vercel.app/assets/shots/32-Create-PIN.webp" width="200" alt="Create PIN"><br><sub><b>PIN lock</b></sub></td>
   </tr>
 </table>
 
-**[See all 24 screenshots on the showcase website →](https://cashnest-showcase.vercel.app/#screens)**
+**[See all 56 screenshots on the showcase website →](https://cashnest-showcase.vercel.app/#screens)**
 
 </div>
 
@@ -88,7 +88,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 ## 🌐 Showcase website
 
-The showcase site (demo video player, all 24 screenshots with a full-screen viewer, feature highlights and a direct APK download button) lives at **<https://cashnest-showcase.vercel.app>**.
+The showcase site (demo video player, all 56 screenshots with a full-screen viewer, feature highlights and a direct APK download button) lives at **<https://cashnest-showcase.vercel.app>**.
 
 ## 🗒️ Release notes
 

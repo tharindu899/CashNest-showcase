@@ -48,7 +48,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
   </tr>
 </table>
 
-**[See all 56 screenshots on the showcase website →](https://cashnest-showcase.vercel.app/#screens)**
+**[See all 60 screenshots on the showcase website →](https://cashnest-showcase.vercel.app/#screens)**
 
 </div>
 
@@ -88,7 +88,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 ## 🌐 Showcase website
 
-The showcase site (demo video player, all 56 screenshots with a full-screen viewer, feature highlights and a direct APK download button) lives at **<https://cashnest-showcase.vercel.app>**.
+The showcase site (demo video player, all 60 screenshots with a full-screen viewer, feature highlights and a direct APK download button) lives at **<https://cashnest-showcase.vercel.app>**.
 
 ## 🗒️ Release notes
 

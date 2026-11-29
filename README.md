@@ -11,7 +11,7 @@ A fast, private personal-finance app for Android — built natively with Kotlin 
 
 ### [⬇️ Download the latest APK](https://github.com/tharindu899/CashNest-showcase/releases/latest)
 
-**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](https://cashnest-showcase.vercel.app/assets/demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-showcase/issues)**
+**[🌐 Live showcase website](https://cashnest-showcase.vercel.app)** · **[🎬 Watch the demo](https://cashnest-showcase.vercel.app/assets/demo.mp4)** · **[🐞 Feedback](https://github.com/tharindu899/CashNest-showcase/issues)** · **[☕ Buy me a coffee](https://buymeacoffee.com/tprabath81s)**
 
 </div>
 
@@ -97,6 +97,22 @@ Each release's changes are listed on the [Releases](https://github.com/tharindu8
 ## 🐞 Feedback
 
 Found a bug or have an idea? Open an [issue](https://github.com/tharindu899/CashNest-showcase/issues) and describe what happened (phone model + Android version help).
+
+---
+
+## ☕ Support CashNest
+
+CashNest is free. If it helps you, a small tip keeps it going. Tips are completely optional. Thank you!
+
+<div align="center">
+
+<a href="https://buymeacoffee.com/tprabath81s"><img src="https://cashnest-showcase.vercel.app/assets/donate-qr.png" width="180" alt="Buy Me a Coffee QR code"></a>
+
+**[☕ Buy me a coffee](https://buymeacoffee.com/tprabath81s)**
+
+*Also in the app under **Settings → Support**.*
+
+</div>
 
 ---
 

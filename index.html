@@ -5,11 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0E1020">
 <meta name="color-scheme" content="dark">
-<title>CashNest — Your money, simply organised</title>
-<meta name="description" content="CashNest — a fast, private personal-finance app for Android. Watch the demo, browse 56 screenshots and download the APK.">
-<meta property="og:title" content="CashNest — Your money, simply organised">
-<meta property="og:description" content="Watch the demo, browse all 56 screens and download the CashNest APK.">
-<meta property="og:image" content="assets/poster.jpg">
+<title>CashNest — Budget &amp; Expense Tracker App for Android</title>
+<meta name="description" content="CashNest is a fast, private budget and expense tracker for Android. Track spending, set budgets, manage loans &amp; savings goals, scan receipts (English &amp; Sinhala) and export your data. Watch the demo and download the APK.">
+<meta name="keywords" content="budget app, expense tracker, money manager, personal finance app, budget planner, Android finance app, savings goals, loan tracker, receipt scanner, Sinhala budget app, Sri Lanka money manager">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://cashnest-showcase.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CashNest">
+<meta property="og:url" content="https://cashnest-showcase.vercel.app/">
+<meta property="og:title" content="CashNest — Budget &amp; Expense Tracker App for Android">
+<meta property="og:description" content="Track spending, set budgets, manage loans and savings goals. Private, fast and built natively for Android.">
+<meta property="og:image" content="https://cashnest-showcase.vercel.app/assets/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CashNest — Budget &amp; Expense Tracker App for Android">
+<meta name="twitter:description" content="Track spending, set budgets, manage loans and savings goals. Private, fast and built natively for Android.">
+<meta name="twitter:image" content="https://cashnest-showcase.vercel.app/assets/poster.jpg">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CashNest", "alternateName": "CashNest Budget & Expense Tracker", "applicationCategory": "FinanceApplication", "operatingSystem": "Android 8.0+", "description": "CashNest is a fast, private budget and expense tracker for Android. Track spending, set budgets, manage loans and savings goals, scan receipts and export your data.", "url": "https://cashnest-showcase.vercel.app/", "image": "https://cashnest-showcase.vercel.app/assets/poster.jpg", "screenshot": ["https://cashnest-showcase.vercel.app/assets/full/01-Home-Dashboard-Dark-Theme.webp", "https://cashnest-showcase.vercel.app/assets/full/04-Analytics-Monthly-Overview.webp", "https://cashnest-showcase.vercel.app/assets/full/12-Records-Budgets-List.webp"], "downloadUrl": "https://github.com/tharindu899/CashNest-releases/releases/latest", "author": {"@type": "Person", "name": "tharindu899", "url": "https://github.com/tharindu899"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is CashNest a budget app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. CashNest is a personal finance app for Android with weekly and monthly budgets, expense and income tracking, savings goals, loans and analytics."}}, {"@type": "Question", "name": "Does CashNest work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your data stays on your phone, with optional local backup or Google Drive backup, and it is protected by PIN and biometric lock."}}, {"@type": "Question", "name": "Does CashNest support Sinhala receipts and multiple currencies?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The receipt scanner reads English and Sinhala receipts, and accounts can use multiple currencies with a built-in converter."}}]}]</script>
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -347,10 +358,10 @@ const S=["01-Home-Dashboard-Dark-Theme","02-Home-Recent-Activity","03-Notificati
 const title=s=>s.slice(3).replace(/-/g," ");
 const gal=$("gal");
 S.forEach((s,i)=>{const b=document.createElement("button");b.className="shot";b.setAttribute("aria-label","Open "+title(s));
-b.innerHTML=`<img src="assets/shots/${s}.webp" alt="${title(s)}" loading="lazy" width="540" height="1200"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="t">${title(s)}</span>`;
+b.innerHTML=`<img src="assets/shots/${s}.webp?v=2" alt="${title(s)}" loading="lazy" width="540" height="1200"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="t">${title(s)}</span>`;
 b.onclick=()=>openLb(i);gal.appendChild(b)});
 const lb=$("lb"),li=$("li"),lc=$("lc");let cur=0,last=null;
-function show(i){cur=(i+S.length)%S.length;li.src=`assets/full/${S[cur]}.webp`;li.alt=title(S[cur]);lc.innerHTML=`<b>${cur+1}</b> / ${S.length} · ${title(S[cur])}`;new Image().src=`assets/full/${S[(cur+1)%S.length]}.webp`}
+function show(i){cur=(i+S.length)%S.length;li.src=`assets/full/${S[cur]}.webp?v=2`;li.alt=title(S[cur]);lc.innerHTML=`<b>${cur+1}</b> / ${S.length} · ${title(S[cur])}`;new Image().src=`assets/full/${S[(cur+1)%S.length]}.webp?v=2`}
 function openLb(i){last=document.activeElement;show(i);lb.classList.add("open");document.body.style.overflow="hidden";$("lx").focus()}
 function closeLb(){lb.classList.remove("open");document.body.style.overflow="";li.removeAttribute("src");last&&last.focus()}
 $("lx").onclick=closeLb;$("lp").onclick=()=>show(cur-1);$("ln").onclick=()=>show(cur+1);

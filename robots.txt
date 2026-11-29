@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cashnest-showcase.vercel.app/sitemap.xml

@@ -107,7 +107,10 @@ h2{font-size:clamp(30px,4.2vw,46px);line-height:1.1;letter-spacing:-1.8px;margin
 .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:26px;padding:32px}
 .card h3{margin:0 0 6px;font-size:22px;letter-spacing:-.5px}
 .vrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 20px}.vrow span{display:inline-flex;align-items:center;gap:8px;background:#ffffff0a;border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:13px;color:#c9cfe8}.vrow .ic{color:var(--lime);font-size:15px}
-.notes{overflow-wrap:anywhere;margin:0 0 24px;padding:0;list-style:none;display:grid;gap:9px;color:var(--mut);font-size:14px;max-height:190px;overflow:auto}.notes li{display:flex;gap:10px}.notes li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime);margin-top:9px;flex:none}
+.notes{overflow-wrap:anywhere;margin:0 0 24px;display:grid;gap:18px;color:var(--mut);font-size:14px}.notes .nl{margin:0}
+.notes .nh{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:4px 11px;border-radius:99px;background:#C6F43217;border:1px solid #C6F43230;color:var(--lime);font-size:12.5px;font-weight:700;letter-spacing:.3px}
+.notes ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}.notes li{display:flex;gap:10px;line-height:1.55}.notes li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime);margin-top:8px;flex:none}
+.notes b{color:var(--text);font-weight:650}.notes code{font:12.5px ui-monospace,Menlo,monospace;background:#ffffff0f;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:#c9cfe8}
 .steps{counter-reset:s;list-style:none;padding:0;margin:20px 0 0;display:grid;gap:16px}
 .steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;color:#c9cfe8;font-size:15px}
 .steps li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:10px;background:var(--lime);color:#12152A;font-weight:800;display:grid;place-items:center;font-size:14px}
@@ -294,7 +297,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 90px;color:var(--mut);fon
     <div class="card rv">
       <h3 id="rtitle">CashNest</h3>
       <div class="vrow" id="rmeta"><span><svg class="ic"><use href="#i-android"/></svg>Android 8.0+</span></div>
-      <ul class="notes" id="rnotes"><li>Loading release notes...</li></ul>
+      <div class="notes" id="rnotes"><p class="nl">Loading release notes...</p></div>
       <a class="btn p" data-apk href="https://github.com/tharindu899/CashNest-showcase/releases/latest" style="width:100%"><svg class="ic f"><use href="#i-android"/></svg><span id="apklabel">Download APK</span></a>
     </div>
     <div class="card rv">
@@ -364,6 +367,34 @@ const $=id=>document.getElementById(id);
 let apkUrl=null;
 const fmtMB=b=>(b/1048576).toFixed(1)+" MB";
 function setApk(u){apkUrl=u;document.querySelectorAll("[data-apk]").forEach(a=>{a.href=u;a.setAttribute("download","")})}
+/* ---------- release notes: show only the useful parts ---------- */
+const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*(.+?)\*/g,"$1");
+function parseNotes(md){
+  md=(md||"").replace(/<!--[\s\S]*?-->/g,"");           /* hide HTML comments */
+  const groups=[];let cur=null,skip=false;
+  md.split(/\r?\n/).forEach(raw=>{
+    const l=raw.trim();if(!l)return;
+    if(/^>/.test(l))return;                                /* hide > quote lines */
+    const h=l.match(/^(#{1,6})\s+(.*)$/);
+    if(h){
+      if(h[1].length===1){cur=null;skip=false;return}     /* hide top "What's new" title */
+      skip=/install|download|how to/i.test(h[2]);         /* hide Install / update section */
+      cur=skip?null:{title:h[2].replace(/[*_`]/g,"").trim(),items:[]};
+      if(cur)groups.push(cur);return;
+    }
+    if(skip)return;
+    const t=l.replace(/^[-*+]\s+/,"").trim();if(!t)return;
+    if(!cur){cur={title:"",items:[]};groups.push(cur)}
+    cur.items.push(t);
+  });
+  return groups.filter(g=>g.items.length);
+}
+function renderNotes(md){
+  const box=$("rnotes"),g=parseNotes(md);
+  if(!g.length){box.innerHTML='<p class="nl">Latest signed release.</p>';return}
+  box.innerHTML=g.map(x=>`<div>${x.title?`<div class="nh">${esc(x.title)}</div>`:""}<ul>${x.items.map(i=>`<li><span>${inline(i)}</span></li>`).join("")}</ul></div>`).join("");
+}
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
   const a=(j.assets||[]).find(x=>/\.apk$/i.test(x.name));
   if(a){setApk(a.browser_download_url);$("apklabel").textContent="Download APK · "+fmtMB(a.size)}
@@ -371,10 +402,8 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`).then(r=>r.ok?r.jso
   const m=$("rmeta");const add=(i,t)=>{const s=document.createElement("span");s.innerHTML=`<svg class="ic"><use href="#${i}"/></svg>`;s.append(t);m.appendChild(s)};
   if(j.published_at)add("i-cal",new Date(j.published_at).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}));
   if(a){add("i-export",fmtMB(a.size));if(a.download_count!=null)add("i-down",a.download_count+" downloads")}
-  const ul=$("rnotes");ul.innerHTML="";
-  const lines=(j.body||"").split(/\r?\n/).map(l=>l.replace(/^\s*[-*+]\s+/,"").replace(/^#+\s*/,"").replace(/[*_`]/g,"").trim()).filter(Boolean).slice(0,10);
-  (lines.length?lines:["Latest signed release."]).forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.appendChild(li)});
-}).catch(()=>{$("rnotes").innerHTML="<li>For release notes, visit the GitHub Releases page.</li>"});
+  renderNotes(j.body);
+}).catch(()=>{$("rnotes").innerHTML='<p class="nl">For release notes, visit the GitHub Releases page.</p>'});
 /* ---------- gallery + lightbox ---------- */
 const S=["01-Home-Dashboard-Dark-Theme","02-Home-Recent-Activity","03-Notifications-Panel","04-Analytics-Monthly-Overview","05-Analytics-Category-Breakdown","06-Analytics-Budget-Progress","07-Analytics-Savings-Goals","08-Analytics-Choose-Month","09-Records-Transactions-List","10-Export-Data","11-Records-Loans-List","12-Records-Budgets-List","13-Records-Savings-Goals","14-Savings-Goal-Add-Money","15-Edit-Budget","16-Transaction-Details","17-Edit-Transaction","18-Quick-Action-Menu","19-Add-Expense","20-Add-Income","21-Add-Transfer","22-Add-Loan-Lent","23-Add-Loan-Borrowed","24-Scan-Receipt","25-Settings-Dark-Theme","26-Settings-Appearance","27-Settings-Data-and-About","28-Home-Split-Card-Style","29-Settings-Split-Card-Style","30-Home-Bank-Card-Style","31-Settings-Bank-Card-Style","32-Create-PIN","33-Enter-PIN","34-Confirm-PIN","35-PIN-Lock-Settings","36-Home-Dashboard-Light-Theme","37-Home-Recent-Activity-Light","38-Analytics-Monthly-Overview-Light","39-Analytics-Category-Breakdown-Light","40-Analytics-Choose-Month-Light","41-Records-Transactions-Light-Theme","42-Records-Loans-Light-Theme","43-Records-Budgets-Light-Theme","44-Records-Savings-Goals-Light","45-Add-Expense-Light","46-Quick-Action-Menu-Light","47-Settings-Light-Theme","48-Settings-Appearance-Light","49-Settings-Data-and-About-Light","50-Category-Settings-Light","51-Currency-Converter-Light","52-App-Update-Details-Light","53-App-Update-Available","54-Notifications-Panel-Light","55-Category-Selection","56-Edit-Account","57-Welcome-Google-Sign-In","58-Checking-Drive-Backup","59-Drive-Backup-Found","60-Settings-Google-Drive","61-Currency-Picker-Fiat","62-Currency-Picker-Crypto"];
 const title=s=>s.slice(3).replace(/-/g," ");
